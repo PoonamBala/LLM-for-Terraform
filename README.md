@@ -5,6 +5,8 @@ Auto-HealCloud is a browser-based AI tool that leverages Large Language Models (
 The tool produces structured security reports with risk classifications (e.g., High, Medium, Low) and provides actionable remediation steps. Additionally, it outputs corrected Terraform code, enabling a self-healing workflow that improves deployment reliability, reduces manual debugging effort, and enhances overall DevOps efficiency.
 
 
+-------------------------------------
+
 
 Tools & Technologies Used:
 
